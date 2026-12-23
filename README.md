@@ -34,8 +34,8 @@ to add the format without the template.
 
 ## Format Options
 
-There are three formats available: pdf, html and docx. The docx only
-contains the styles.
+There are four formats available: pdf, typst, html and docx. The docx
+only contains the styles.
 
 ### `anu-report-html`
 
@@ -44,6 +44,23 @@ contains the styles.
 ### `anu-report-pdf`
 
 [![](examples/template-pdf.png)](examples/template.pdf)
+
+### `anu-report-typst`
+
+[![](examples/template-typst.png)](examples/template-typst.pdf)
+
+This makes a PDF in the same style as `anu-report-pdf` using
+[Typst](https://quarto.org/docs/output-formats/typst.html), so you do
+not need LaTeX. It requires Quarto 1.5 or later.
+
+- If you use both PDF formats, list `anu-report-typst` below
+  `anu-report-pdf` and give it its own `output-file`, as in the
+  template. Rendering only `anu-report-typst` still removes a LaTeX PDF
+  with the same name as your document, so render both together to keep
+  both.
+- Citations are formatted as in the other formats, so you can change the
+  style with `csl`. To use Typst’s own citations instead, set both
+  `citeproc: false` and `variant: +citations`.
 
 ### `anu-report-docx`
 

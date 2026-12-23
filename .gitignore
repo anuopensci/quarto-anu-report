@@ -5,4 +5,5 @@
 template.html
 template_files
 ^template.pdf$
+/template-typst.pdf
 README_files

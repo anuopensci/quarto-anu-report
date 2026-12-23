@@ -50,6 +50,28 @@ contributes:
       # - assets/title.tex
       #template: assets/template.tex
 
+    typst:
+      papersize: a4
+      margin:
+        x: 25mm
+        y: 30mm
+      titlepage-margin:
+        top: 3in
+        bottom: 1in
+        x: 1in
+      title-bg-image: assets/images/coverpage.jpg
+      bg-image: assets/images/page-background.jpg
+      # Quarto looks these up from the working directory: the first is found when
+      # rendering from the document's folder, the second from the project's root.
+      font-paths:
+      - assets/webfonts
+      - _extensions
+      # same citation style as the other formats
+      citeproc: true
+      template-partials:
+      - typst-template.typ
+      - typst-show.typ
+
     docx:
       reference-doc: anu-reference-doc.docx
 

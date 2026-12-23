@@ -48,6 +48,14 @@ format:
     keep-tex: true
     summary-title: "Executive Summary"
     watermark: DRAFT
+  # Typst also makes a PDF. If you use both, keep this one below the LaTeX one
+  # and with its own file name, or one will overwrite the other.
+  anu-report-typst:
+    output-file: template-typst.pdf
+    hide-description: false
+    hide-summary: false
+    summary-title: "Executive Summary"
+    watermark: DRAFT
   anu-report-docx: default
 bibliography: ref.bib
 ---
